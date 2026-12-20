@@ -1,0 +1,6 @@
+{
+  "name": "PiStar Biomechanics Studio",
+  "description": "3D Clinical Plantar Biomechanics & Diabetic Foot Ulcer Screening workstation transforming 32x32 Velostat crossbar pressure mat scans into interactive anatomical digital twins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
